@@ -6,16 +6,10 @@
     "uniques": 2
   },
   {
-    "path": "/imhuay/huaytools",
-    "title": "Overview",
-    "count": 1,
-    "uniques": 1
-  },
-  {
     "path": "/imhuay/huaytools/blob/master/requirements.txt",
     "title": "/blob/master/requirements.txt",
-    "count": 1,
-    "uniques": 1
+    "count": 2,
+    "uniques": 2
   },
   {
     "path": "/imhuay/huaytools/issues/1",
