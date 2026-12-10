@@ -2,8 +2,8 @@
   {
     "path": "/imhuay/sspace",
     "title": "Overview",
-    "count": 40,
-    "uniques": 36
+    "count": 38,
+    "uniques": 34
   },
   {
     "path": "/imhuay/sspace/blob/master/notes/_archives/2025/09/Transformer.md",
@@ -30,6 +30,12 @@
     "uniques": 4
   },
   {
+    "path": "/imhuay/sspace/blob/master/notes/_archives/2023/01/sql-计算信息熵与信息增益.md",
+    "title": "/blob/master/notes/_archives/2023/01/sql-计算信息熵与信息增益.md",
+    "count": 4,
+    "uniques": 4
+  },
+  {
     "path": "/imhuay/sspace/blob/master/notes/000-数据结构与算法.md",
     "title": "/blob/master/notes/000-数据结构与算法.md",
     "count": 4,
@@ -42,20 +48,14 @@
     "uniques": 3
   },
   {
+    "path": "/imhuay/sspace/blob/master/notes/_archives/2022/06/Markdown_简历工具.md",
+    "title": "/blob/master/notes/_archives/2022/06/Markdown_简历工具.md",
+    "count": 3,
+    "uniques": 3
+  },
+  {
     "path": "/imhuay/sspace/blob/master/notes/_archives/2022/07/PyCharm配置.md",
     "title": "/blob/master/notes/_archives/2022/07/PyCharm配置.md",
-    "count": 3,
-    "uniques": 3
-  },
-  {
-    "path": "/imhuay/sspace/blob/master/notes/_archives/2022/08/Python容器基类的使用.md",
-    "title": "/blob/master/notes/_archives/2022/08/Python容器基类的使用.md",
-    "count": 3,
-    "uniques": 3
-  },
-  {
-    "path": "/imhuay/sspace/blob/master/notes/_archives/2022/09/python-dataclass使用记录.md",
-    "title": "/blob/master/notes/_archives/2022/09/python-dataclass使用记录.md",
     "count": 3,
     "uniques": 3
   }
