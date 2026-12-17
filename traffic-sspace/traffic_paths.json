@@ -2,8 +2,8 @@
   {
     "path": "/imhuay/sspace",
     "title": "Overview",
-    "count": 34,
-    "uniques": 29
+    "count": 38,
+    "uniques": 33
   },
   {
     "path": "/imhuay/sspace/blob/master/notes/_archives/2023/01/sql-计算信息熵与信息增益.md",
@@ -18,20 +18,26 @@
     "uniques": 4
   },
   {
-    "path": "/imhuay/sspace/blob/master/notes/_archives/2022/07/PyCharm配置.md",
-    "title": "/blob/master/notes/_archives/2022/07/PyCharm配置.md",
-    "count": 4,
-    "uniques": 4
-  },
-  {
     "path": "/imhuay/sspace/blob/master/notes/_archives/2022/05/不平衡学习概述.md",
     "title": "/blob/master/notes/_archives/2022/05/不平衡学习概述.md",
     "count": 3,
     "uniques": 3
   },
   {
-    "path": "/imhuay/sspace/blob/master/notes/_archives/2022/06/Markdown_简历工具.md",
-    "title": "/blob/master/notes/_archives/2022/06/Markdown_简历工具.md",
+    "path": "/imhuay/sspace/blob/master/notes/_archives/2022/05/过拟合与正则化.md",
+    "title": "/blob/master/notes/_archives/2022/05/过拟合与正则化.md",
+    "count": 3,
+    "uniques": 3
+  },
+  {
+    "path": "/imhuay/sspace/blob/master/notes/_archives/2022/07/PyCharm配置.md",
+    "title": "/blob/master/notes/_archives/2022/07/PyCharm配置.md",
+    "count": 3,
+    "uniques": 3
+  },
+  {
+    "path": "/imhuay/sspace/blob/master/notes/_archives/2022/09/设计模式-工厂模式.md",
+    "title": "/blob/master/notes/_archives/2022/09/设计模式-工厂模式.md",
     "count": 3,
     "uniques": 3
   },
@@ -51,12 +57,6 @@
     "path": "/imhuay/sspace/blob/master/notes/_archives/2025/09/Transformer.md",
     "title": "/blob/master/notes/_archives/2025/09/Transformer.md",
     "count": 3,
-    "uniques": 2
-  },
-  {
-    "path": "/imhuay/sspace/blob/master/notes/000-数据结构与算法.md",
-    "title": "/blob/master/notes/000-数据结构与算法.md",
-    "count": 2,
     "uniques": 2
   }
 ]
