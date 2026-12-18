@@ -2,8 +2,8 @@
   {
     "path": "/imhuay/sspace",
     "title": "Overview",
-    "count": 38,
-    "uniques": 33
+    "count": 35,
+    "uniques": 31
   },
   {
     "path": "/imhuay/sspace/blob/master/notes/_archives/2023/01/sql-计算信息熵与信息增益.md",
@@ -14,6 +14,12 @@
   {
     "path": "/imhuay/sspace/blob/master/notes/_archives/2022/06/python类方法中self的含义.md",
     "title": "/blob/master/notes/_archives/2022/06/python类方法中self的含义.md",
+    "count": 4,
+    "uniques": 4
+  },
+  {
+    "path": "/imhuay/sspace/blob/master/notes/_archives/2022/09/设计模式-工厂模式.md",
+    "title": "/blob/master/notes/_archives/2022/09/设计模式-工厂模式.md",
     "count": 4,
     "uniques": 4
   },
@@ -30,20 +36,14 @@
     "uniques": 3
   },
   {
+    "path": "/imhuay/sspace/blob/master/notes/_archives/2022/06/python国内镜像源.md",
+    "title": "/blob/master/notes/_archives/2022/06/python国内镜像源.md",
+    "count": 3,
+    "uniques": 3
+  },
+  {
     "path": "/imhuay/sspace/blob/master/notes/_archives/2022/07/PyCharm配置.md",
     "title": "/blob/master/notes/_archives/2022/07/PyCharm配置.md",
-    "count": 3,
-    "uniques": 3
-  },
-  {
-    "path": "/imhuay/sspace/blob/master/notes/_archives/2022/09/设计模式-工厂模式.md",
-    "title": "/blob/master/notes/_archives/2022/09/设计模式-工厂模式.md",
-    "count": 3,
-    "uniques": 3
-  },
-  {
-    "path": "/imhuay/sspace/blob/master/notes/_archives/2022/10/语言模型.md",
-    "title": "/blob/master/notes/_archives/2022/10/语言模型.md",
     "count": 3,
     "uniques": 3
   },
