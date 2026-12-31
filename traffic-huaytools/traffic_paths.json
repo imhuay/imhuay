@@ -1,13 +1,13 @@
 [
   {
-    "path": "/imhuay/huaytools/blob/master/.github/workflows/release.yml",
-    "title": "/blob/master/.github/workflows/release.yml",
-    "count": 1,
-    "uniques": 1
-  },
-  {
     "path": "/imhuay/huaytools/blob/master/README.md",
     "title": "/blob/master/README.md",
+    "count": 2,
+    "uniques": 2
+  },
+  {
+    "path": "/imhuay/huaytools/blob/master/.github/workflows/release.yml",
+    "title": "/blob/master/.github/workflows/release.yml",
     "count": 1,
     "uniques": 1
   },
