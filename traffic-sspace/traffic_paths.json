@@ -2,8 +2,8 @@
   {
     "path": "/imhuay/sspace",
     "title": "Overview",
-    "count": 29,
-    "uniques": 26
+    "count": 28,
+    "uniques": 24
   },
   {
     "path": "/imhuay/sspace/blob/master/notes/_archives/2022/05/Sentence-BERT论文笔记.md",
@@ -42,8 +42,8 @@
     "uniques": 3
   },
   {
-    "path": "/imhuay/sspace/blob/master/notes/_archives/2022/09/设计模式-工厂模式.md",
-    "title": "/blob/master/notes/_archives/2022/09/设计模式-工厂模式.md",
+    "path": "/imhuay/sspace/blob/master/notes/_archives/2022/09/python-requirements语法.md",
+    "title": "/blob/master/notes/_archives/2022/09/python-requirements语法.md",
     "count": 3,
     "uniques": 3
   },
